@@ -1,0 +1,107 @@
+#menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: -200px; /* Start menu off-screen to the right */
+    width: 200px;
+    height: 100%;
+    background-color: #333;
+    padding-top: 50px; /* Adjust padding as needed */
+    transition: transform 0.3s ease; /* Add transition effect */
+    z-index: 9999; /* Ensure the menu stays above other elements */
+    overflow-y: auto; /* Add scrollbar if content exceeds menu height */
+}
+
+
+
+
+#menu a {
+    display: block;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s; /* Add transition effect */
+}
+
+#menu a:hover {
+    background-color: #555;
+}
+
+#menu.close {
+    transform: translateX(-200px); /* Hide the menu by default */
+}
+
+#content {
+    transition: margin-left 0.3s; /* Add transition effect */
+}
+
+/* Style for the content area */
+
+/* CSS for the dropdown content */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    right: 0;
+    padding: 10px;
+    border-radius: 5px; /* Rounded corners */
+    border: 1px solid #ccc; /* Add border */
+}
+
+.dropdown-content a {
+    display: block;
+    color: #333; /* Text color */
+    text-decoration: none;
+    padding: 8px 10px;
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; /* Background color on hover */
+}
+
+/* Adjustments for the last dropdown item */
+.dropdown-content a:last-child {
+    border-bottom: none; /* Remove bottom border for the last item */
+}
+
+/* Task creation popup styles */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+}
+
+.popup-content {
+    background-color: #fefefe;
+    margin: 20% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}

@@ -1,0 +1,22 @@
+body, html {
+    height: 100%;
+}
+
+.gradient-custom {
+    background: linear-gradient(to right, #4e54c8, #8f94fb);
+}
+
+.fade-in {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.card-bg {
+    background: #343a40;
+    border-radius: 1rem;
+}
